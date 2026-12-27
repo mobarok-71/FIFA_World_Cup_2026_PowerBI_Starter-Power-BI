@@ -1,0 +1,33 @@
+﻿MatchID,MatchDate,Stage,HomeTeamID,HomeCountry,HomeGoals,AwayTeamID,AwayCountry,AwayGoals,StadiumID,Stadium,MatchNote,MatchStatus
+73,2026-06-28,Round of 32,28,South Africa,0,9,Canada,1,8,Los Angeles Stadium,,Completed
+74,2026-06-29,Round of 32,18,Germany,1,25,Paraguay,1,3,Boston Stadium,Germany 3-4 Paraguay on penalties,Completed
+75,2026-06-29,Round of 32,23,Netherlands,1,22,Morocco,1,5,Estadio Monterrey,Netherlands 2-3 Morocco on penalties,Completed
+76,2026-06-29,Round of 32,7,Brazil,2,20,Japan,1,6,Houston Stadium,,Completed
+77,2026-06-30,Round of 32,17,France,3,30,Sweden,0,11,New York New Jersey Stadium,,Completed
+78,2026-06-30,Round of 32,13,Côte d’Ivoire,1,24,Norway,2,4,Dallas Stadium,,Completed
+79,2026-06-30,Round of 32,21,Mexico,2,14,Ecuador,0,9,Mexico City Stadium,,Completed
+80,2026-07-01,Round of 32,16,England,2,11,Congo DR,1,1,Atlanta Stadium,,Completed
+81,2026-07-01,Round of 32,32,USA,2,6,Bosnia and Herzegovina,0,13,San Francisco Bay Area Stadium,,Completed
+82,2026-07-01,Round of 32,5,Belgium,3,27,Senegal,2,14,Seattle Stadium,,Completed
+83,2026-07-02,Round of 32,26,Portugal,2,12,Croatia,1,15,Toronto Stadium,,Completed
+84,2026-07-02,Round of 32,29,Spain,3,4,Austria,0,8,Los Angeles Stadium,,Completed
+85,2026-07-02,Round of 32,31,Switzerland,2,1,Algeria,0,2,BC Place Vancouver,,Completed
+86,2026-07-03,Round of 32,2,Argentina,3,8,Cabo Verde,2,10,Miami Stadium,After extra time,Completed
+87,2026-07-03,Round of 32,10,Colombia,1,19,Ghana,0,7,Kansas City Stadium,,Completed
+88,2026-07-03,Round of 32,3,Australia,1,15,Egypt,1,4,Dallas Stadium,Australia 2-4 Egypt on penalties,Completed
+89,2026-07-04,Round of 16,25,Paraguay,0,17,France,1,12,Philadelphia Stadium,,Completed
+90,2026-07-04,Round of 16,9,Canada,0,22,Morocco,3,6,Houston Stadium,,Completed
+91,2026-07-05,Round of 16,7,Brazil,1,24,Norway,2,11,New York New Jersey Stadium,,Completed
+92,2026-07-05,Round of 16,21,Mexico,2,16,England,3,9,Mexico City Stadium,,Completed
+93,2026-07-06,Round of 16,26,Portugal,0,29,Spain,1,4,Dallas Stadium,,Completed
+94,2026-07-06,Round of 16,32,USA,1,5,Belgium,4,14,Seattle Stadium,,Completed
+95,2026-07-07,Round of 16,2,Argentina,3,15,Egypt,2,1,Atlanta Stadium,,Completed
+96,2026-07-07,Round of 16,31,Switzerland,0,10,Colombia,0,2,BC Place Vancouver,Switzerland 4-3 Colombia on penalties,Completed
+97,2026-07-09,Quarter-final,17,France,2,22,Morocco,0,3,Boston Stadium,,Completed
+98,2026-07-10,Quarter-final,29,Spain,2,5,Belgium,1,8,Los Angeles Stadium,,Completed
+99,2026-07-11,Quarter-final,24,Norway,1,16,England,2,10,Miami Stadium,After extra time,Completed
+100,2026-07-11,Quarter-final,2,Argentina,3,31,Switzerland,1,7,Kansas City Stadium,After extra time,Completed
+101,2026-07-14,Semi-final,17,France,0,29,Spain,2,4,Dallas Stadium,,Completed
+102,2026-07-15,Semi-final,16,England,1,2,Argentina,2,1,Atlanta Stadium,,Completed
+103,2026-07-18,Third-place match,17,France,4,16,England,6,10,Miami Stadium,,Completed
+104,2026-07-19,Final,29,Spain,1,2,Argentina,0,11,New York New Jersey Stadium,After extra time,Completed
